@@ -1,6 +1,6 @@
 # Todoing
 
-A simple to-do app with user accounts, styled after Google Tasks: one column per list, an "Add a task" row, round checkboxes and a collapsible "Completed" section.
+A simple to-do app with user accounts, styled after Google Tasks in strict black and white: one column per list, an "Add a task" row, round checkboxes and a collapsible "Completed" section.
 
 **Live:** https://todoing-7mr4.onrender.com
 
@@ -15,7 +15,7 @@ A simple to-do app with user accounts, styled after Google Tasks: one column per
 ## Stack
 
 - **Server:** Node + Express 5, PostgreSQL through `pg` (plain parameterized SQL)
-- **Client:** React 18 + Vite, built into `client/dist` and served by Express
+- **Client:** React 18 + Vite, built into `client/dist` and served by Express. Type is Archivo (self-hosted variable font; the condensed width does the display work)
 - **Hosting:** one Render web service plus Render Postgres, defined in [`render.yaml`](render.yaml)
 
 ```

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../api.js';
+import { Icon } from '../icons.jsx';
 
 export default function AuthPage({ mode, onAuth }) {
   const isSignup = mode === 'signup';
@@ -25,15 +26,15 @@ export default function AuthPage({ mode, onAuth }) {
 
   return (
     <main className="auth">
-      <section className="auth-hero">
-        <h1 className="wordmark">Todoing</h1>
-        <p className="tagline">do cool shit!</p>
-        <div className="hero-photo" role="img" aria-label="Black and white photo of a skater popping an ollie in front of a graffiti wall" />
-      </section>
+      <div className="hero-photo" role="img" aria-label="Black and white photo of a skater popping an ollie in front of a graffiti wall" />
 
       <section className="auth-panel">
+        <header className="auth-brand">
+          <h1 className="wordmark">Todoing</h1>
+          <p className="tagline">do cool shit!</p>
+        </header>
         <form className="auth-form" onSubmit={submit} noValidate>
-          <h2>{isSignup ? 'Create your account' : 'Welcome back'}</h2>
+          <h2>{isSignup ? 'Make an account' : 'Log in to your lists'}</h2>
           <label>
             Email
             <input
@@ -56,7 +57,10 @@ export default function AuthPage({ mode, onAuth }) {
             />
           </label>
           {isSignup && <p className="hint">At least 8 characters.</p>}
-          <p className="form-error" role="alert">{error}</p>
+          <p className="form-error" role="alert">
+            {error && <Icon name="alert" size={18} />}
+            {error}
+          </p>
           <button className="btn-primary" disabled={busy}>
             {busy ? 'One sec…' : isSignup ? 'Sign up' : 'Log in'}
           </button>

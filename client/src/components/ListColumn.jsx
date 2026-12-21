@@ -99,7 +99,7 @@ export default function ListColumn({ list, call, onChange, onDelete }) {
           <TaskItem key={t.id} task={t} onUpdate={(p) => updateTask(t.id, p)} onDelete={() => deleteTask(t.id)} />
         ))}
         {!open.length && (
-          <p className="empty">{done.length ? 'All tasks complete. Nice work!' : 'No tasks yet. Add one above.'}</p>
+          <p className="empty">{done.length ? 'All done here.' : 'No tasks yet. Add one above.'}</p>
         )}
       </div>
 
