@@ -15,7 +15,7 @@ A simple to-do app with user accounts, styled after Google Tasks in strict black
 ## Stack
 
 - **Server:** Node + Express 5, PostgreSQL through `pg` (plain parameterized SQL)
-- **Client:** React 18 + Vite, built into `client/dist` and served by Express. Type is Archivo (self-hosted variable font; the condensed width does the display work)
+- **Client:** React 18 + Vite, built into `client/dist` and served by Express. Type is Helvetica (the system copy on Apple devices, Nimbus Sans / TeX Gyre Heros / Arial elsewhere)
 - **Hosting:** one Render web service plus Render Postgres, defined in [`render.yaml`](render.yaml)
 
 ```
