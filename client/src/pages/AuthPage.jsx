@@ -28,7 +28,7 @@ export default function AuthPage({ mode, onAuth }) {
       <section className="auth-hero">
         <h1 className="wordmark">Todoing</h1>
         <p className="tagline">do cool shit!</p>
-        <div className="hero-photo" role="img" aria-label="A skater crouching on a skateboard in a covered skate park" />
+        <div className="hero-photo" role="img" aria-label="Black and white photo of a skater popping an ollie in front of a graffiti wall" />
       </section>
 
       <section className="auth-panel">
