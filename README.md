@@ -2,7 +2,7 @@
 
 A simple to-do app with user accounts, styled after Google Tasks: one column per list, an "Add a task" row, round checkboxes and a collapsible "Completed" section.
 
-**Live:** _URL goes here after the first Render deploy_
+**Live:** https://todoing-7mr4.onrender.com
 
 ## Features
 
