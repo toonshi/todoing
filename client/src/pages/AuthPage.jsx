@@ -55,10 +55,12 @@ export default function AuthPage({ mode, onAuth }) {
             />
           </label>
           {isSignup && <p className="hint">At least 8 characters.</p>}
-          <p className="form-error" role="alert">
-            {error && <Icon name="alert" size={18} />}
-            {error}
-          </p>
+          {error && (
+            <p className="form-error" role="alert">
+              <Icon name="alert" size={18} />
+              {error}
+            </p>
+          )}
           <button className="btn-primary" disabled={busy}>
             {busy ? 'One sec…' : isSignup ? 'Sign up' : 'Log in'}
           </button>
