@@ -1,0 +1,26 @@
+# Render Blueprint: New → Blueprint → pick this repo. Creates the database and the web service.
+databases:
+  - name: todoing-db
+    plan: free
+    databaseName: todoing
+    user: todoing
+
+services:
+  - type: web
+    name: todoing
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: todoing-db
+          property: connectionString
+      - key: SESSION_SECRET
+        generateValue: true
