@@ -179,7 +179,7 @@ button { cursor: pointer; }
 
 @media (max-width: 760px) {
   .auth { grid-template-columns: 1fr; }
-  .hero-photo { min-height: 0; height: 42vh; background-position: center 45%; }
+  .hero-photo { order: -1; min-height: 0; height: 42vh; background-position: center 45%; }
   .auth-panel { padding: 28px 24px 40px; }
   .wordmark { font-size: clamp(64px, 20vw, 96px); }
   .tagline { margin-top: 10px; font-size: 18px; }

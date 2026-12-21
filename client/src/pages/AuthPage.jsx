@@ -26,8 +26,6 @@ export default function AuthPage({ mode, onAuth }) {
 
   return (
     <main className="auth">
-      <div className="hero-photo" role="img" aria-label="Black and white photo of a skater popping an ollie in front of a graffiti wall" />
-
       <section className="auth-panel">
         <header className="auth-brand">
           <h1 className="wordmark">Todoing</h1>
@@ -72,6 +70,8 @@ export default function AuthPage({ mode, onAuth }) {
           </p>
         </form>
       </section>
+
+      <div className="hero-photo" role="img" aria-label="Black and white photo of a skater popping an ollie in front of a graffiti wall" />
     </main>
   );
 }
