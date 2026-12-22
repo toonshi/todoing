@@ -66,7 +66,7 @@ export default function Board({ user, onSignedOut }) {
       <header className="topbar">
         <div className="brand">
           <span className="logo-mark"><Icon name="check" size={18} /></span>
-          <span className="brand-name">Todoing</span>
+          <span className="brand-name">Todolist</span>
         </div>
         <div className="account">
           <span className="account-email">{user.email}</span>

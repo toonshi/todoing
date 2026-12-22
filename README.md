@@ -1,4 +1,4 @@
-# Todoing
+# Todolist
 
 A simple to-do app with user accounts, styled after Google Tasks in strict black and white: one column per list, an "Add a task" row, round checkboxes and a collapsible "Completed" section.
 

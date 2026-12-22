@@ -28,8 +28,8 @@ export default function AuthPage({ mode, onAuth }) {
     <main className="auth">
       <section className="auth-panel">
         <header className="auth-brand">
-          <h1 className="wordmark">Todoing</h1>
-          <p className="tagline">do cool shit!</p>
+          <h1 className="wordmark">Todolist</h1>
+          <p className="tagline">do cool stuff!</p>
         </header>
         <form className="auth-form" onSubmit={submit} noValidate>
           <h2>{isSignup ? 'Make an account' : 'Log in to your lists'}</h2>
